@@ -13,6 +13,11 @@ h1{
   font-weight: 400;
   font-size: 50px;
   font-style: normal;
+  transition: 0.5s;
+}
+h1:hover{
+  -webkit-text-stroke: 2px #fff;
+  color: transparent;
 }
 h2 {
   color: #F8F4E3;
@@ -85,6 +90,25 @@ a {
   font-size: 20px;
 }
 
+.bg-video {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  z-index: -1;
+}
+@media (min-aspect-ratio: 16/9){
+  .bg-video{
+    width: 100%;
+    height: auto;
+  }
+}
+@media (max-aspect-ratio: 16/9){
+  .bg-video{
+    width: auto;
+    height: 100%;
+  }
+}
+
 .content-wrapper {
   max-width: 1000px;
   margin: 0 auto;
@@ -114,3 +138,4 @@ a {
  .media-row, .media-row.reverse {
     flex-direction: column;
 }
+
