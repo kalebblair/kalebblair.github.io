@@ -30,6 +30,8 @@ a {
   color: inherit;
   text-decoration: none;
 }
+
+/* Home Page Text */
 .home-container {
   min-height: 100vh;
   display: flex;
@@ -50,7 +52,15 @@ a {
   text-align: center;
   width: 100%;
 }
+.btn {
+  display: inline-block;
+  border: 2px solid #fff;
+  padding: 14px 70px;
+  border-radius: 50 px;
+  margin-top: 20px;
+}
 
+/* Navbar  */
 .header {
     position: sticky;
     top: 0;
@@ -63,13 +73,11 @@ a {
     align-items: center;
     z-index: 1000;
 }
-
 .logo_container {
     font-size: 24px;
     font-weight: bold;
     flex-shrink: 0;
 }
-
 .navigation {
     display: flex;
     justify-content: flex-end;
@@ -78,40 +86,35 @@ a {
     flex-wrap: wrap;
     min-width: 0;
 }
-
 .navigation a {
     color: white;
     text-decoration: none;
     font-size: 16px;
     white-space: nowrap;
 }
-
 .navigation a:hover {
     color: #00bcd4;
 }
-
 @media (max-width: 768px) {
     .header {
         flex-direction: column;
         gap: 15px;
         padding: 15px;
     }
-
     .navigation {
         flex-wrap: wrap;
         justify-content: center;
         gap: 15px;
     }
-
     .logo_container {
         font-size: 20px;
     }
-
     .navigation a {
         font-size: 14px;
     }
 }
 
+/* Background Vid */
 .bg-video {
   position: fixed;
   top: 0;
@@ -134,7 +137,7 @@ a {
   }
 }
 
-
+/* Home Page Cards  */
 .card-container {
     display: flex;
     justify-content: center;
@@ -173,33 +176,46 @@ a {
     line-height: 1.5;
 }
 
-.content-wrapper {
-  max-width: 1000px;
-  margin: 0 auto;
-  padding: 20px;
-  display: flex;
-  flex-direction: column;
-  gap: 40px;
-}
-.media-row {
+/* Columns */
+.columns-container {
     display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 25px;
+    width: 100%;
+    margin-top: 20px;
+}
+.column {
+    display: flex;
+    flex-direction: column;
     align-items: center;
-    gap: 30px;
+    flex: 1;
+    min-width: 0;
+    gap: 20px;
 }
-.media-row.reverse {
-  flex-direction: row-reverse;
+.column-title {
+    width: 100%;
+    text-align: center;
+    margin: 0;
+    padding: 12px;
+    box-sizing: border-box;
+    color: white;
+    border-radius: 8px;
+    font-size: 35px;
 }
-.text-box, .video-box {
-  flex: 1;
-  min-width: 300px;
-}
-.video-box video {
-  width: 100%;
-  height: auto;
-  display: block;
+.column .card {
+    width: 100%;
+    max-width: 300px;
+    box-sizing: border-box;
 }
 @media (max-width: 768px) {
- .media-row, .media-row.reverse {
-    flex-direction: column;
+    .columns-container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .column {
+        width: 100%;
+    }
 }
 
