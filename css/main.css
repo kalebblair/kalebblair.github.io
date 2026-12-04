@@ -221,7 +221,7 @@ a {
 
 .video-wrapper {
     width: 100%;
-    min-height: 80vh;
+    min-height: 70vh;
     display: flex;
     justify-content: center;
     align-items: center;
@@ -245,33 +245,37 @@ a {
 
 /* Content Wrapper */
 .content-wrapper {
-  max-width: 1000px;
-  margin: 0 auto;
-  padding: 20px;
-  display: flex;
-  flex-direction: column;
-  gap: 40px;
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 20px;
 }
-.media-row {
+.content-row {
     display: flex;
     align-items: center;
+    justify-content: center;
     gap: 30px;
     padding: 50px;
 }
-.media-row.reverse {
+.content-row.reverse {
   flex-direction: row-reverse;
 }
-.text-box, .video-box {
-  flex: 1;
-  min-width: 300px;
+.text-box {
+    flex: 0 1 45%;
+    min-width: 0;
+    max-width: 450px;
 }
-.video-box video {
+.media-box {
+    flex: 0 1 45%;
+    min-width: 0;
+    max-width: 450px;
+}
+.media-box video {
   width: 100%;
   height: auto;
   display: block;
 }
 @media (max-width: 768px) {
- .media-row, .media-row.reverse {
+ .content-row, .content-row.reverse {
     flex-direction: column;
 }
 
