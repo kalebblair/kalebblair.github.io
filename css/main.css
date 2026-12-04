@@ -38,10 +38,6 @@ a {
   justify-content: center;
   align-items: center;
 }
-.home-container a:hover{
-  -webkit-text-stroke: 2px #fff;
-  color: transparent;
-}
 .home-container h2{
     font-size: 30px;
 }
@@ -51,16 +47,13 @@ a {
   flex-direction: column;
   align-items: center;
 }
+.home-content h1 a:hover{
+  -webkit-text-stroke: 2px #fff;
+  color: transparent;
+}
 .centered {
   text-align: center;
   width: 100%;
-}
-.btn {
-  display: inline-block;
-  border: 2px solid #fff;
-  padding: 14px 70px;
-  border-radius: 50 px;
-  margin-top: 20px;
 }
 
 /* Navbar  */
@@ -81,6 +74,10 @@ a {
     font-weight: bold;
     flex-shrink: 0;
 }
+.logo_container h1:hover{
+    -webkit-text-stroke: 2px #fff;
+    color: transparent;
+}
 .navigation {
     display: flex;
     justify-content: flex-end;
@@ -95,8 +92,9 @@ a {
     font-size: 16px;
     white-space: nowrap;
 }
-.navigation a:hover {
-    color: #00bcd4;
+.navigation h2:hover {
+    -webkit-text-stroke: 1px #fff;
+    color: transparent;
 }
 @media (max-width: 768px) {
     .header {
@@ -140,7 +138,7 @@ a {
   }
 }
 
-/* Home Page Cards  */
+/* Cards  */
 .card-container {
     display: flex;
     justify-content: center;
@@ -222,6 +220,7 @@ a {
     }
 }
 
+/* Video Container  */
 .video-wrapper {
     width: 100%;
     min-height: 70vh;
@@ -281,4 +280,3 @@ a {
  .content-row, .content-row.reverse {
     flex-direction: column;
 }
-
